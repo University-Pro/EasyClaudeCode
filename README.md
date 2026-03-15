@@ -11,6 +11,8 @@
 <a id="english"></a>
 ## 🇺🇸 English
 
+<img src="install.png" alt="photo" width="400" height="300">
+
 ### Overview
 EasyClaudeCode is a Windows installer package for the Claude Code CLI, created using Inno Setup. It provides a streamlined installation experience with built-in portable Git and automatic environment configuration.
 
